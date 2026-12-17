@@ -16,10 +16,10 @@ mkdir -p $LOG_FOLDER
 
 if [ $USERID -ne 0 ] 
 then 
-    echo "Please run the script with root user" | tee -a $LOG_FILE
+    echo -e "$R ERROR:: $N Please run the script with root user" | tee -a $LOG_FILE
     exit 1
 else
-    echo "Script runned with root user ... HAPPY SCRIPTING" | tee -a $LOG_FILE
+    echo -e "$G Script runned with root user $N ... HAPPY SCRIPTING" | tee -a $LOG_FILE
 fi 
 
 # When ever we call a function we should pass the arguments in the below scenario...
